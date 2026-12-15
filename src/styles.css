@@ -224,6 +224,40 @@
   animation: fade-in 0.6s ease 1.8s both;
 }
 
+/* Project page: the intro block rises as the extra note opens beneath it. */
+.panel-lift {
+  flex-grow: 1;
+  transition: flex-grow 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.panel-lift.is-open {
+  flex-grow: 0;
+}
+.more-info {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.more-info.is-open {
+  grid-template-rows: 1fr;
+}
+.more-info-inner {
+  overflow: hidden;
+}
+.more-info-copy {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.45s ease 0.12s,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
+}
+.more-info.is-open .more-info-copy {
+  opacity: 1;
+  transform: none;
+}
+.info-swap {
+  animation: fade-in 0.35s ease both;
+}
+
 @keyframes fade-in {
   from {
     opacity: 0;
@@ -269,15 +303,23 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .slice {
+  .slice,
+  .panel-lift,
+  .more-info,
+  .more-info-copy {
     transition: none;
   }
   .panel-wash,
   .wipe-text,
   .wipe::after,
   .tile,
-  .scroll-hint {
+  .scroll-hint,
+  .info-swap {
     animation-duration: 0.01s;
     animation-delay: 0s;
+  }
+  .more-info-copy {
+    opacity: 1;
+    transform: none;
   }
 }

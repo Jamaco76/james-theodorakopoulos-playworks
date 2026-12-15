@@ -29,6 +29,9 @@ export type Project = {
   category: string;
   year: string;
   summary: string;
+  moreInfo: string;
+  /** Optional store or download page. Projects without one hide the button after More info. */
+  link?: { label: string; href: string };
   details: { label: string; value: string }[];
   cover: string;
   gallery: string[];
@@ -37,11 +40,14 @@ export type Project = {
 // Placeholder projects: replace with the owner's real work.
 export const projects: Project[] = [
   {
-    slug: "hollow-tide",
-    title: "Hollow Tide",
+    slug: "Project-Shutter-Paradox",
+    title: "Project Shutter Paradox",
     category: "Video Game",
-    year: "2025",
+    year: "2027",
     summary: "A quiet adventure about keeping a lighthouse lit through one long, foggy winter.",
+    moreInfo:
+      "You tend the lamp through storms that rewrite the coastline each night. The fog hides wrecks, visitors, and a tide that remembers who left the light on. Built as a slow exploration game where the weather is the level design.",
+    link: { label: "Itch.io", href: "https://itch.io" },
     details: [
       { label: "Role", value: "Game Director, Design" },
       { label: "Tools", value: "Unity, Blender" },
@@ -51,11 +57,13 @@ export const projects: Project[] = [
     gallery: [hollow_tide_2.url, hollow_tide_3.url],
   },
   {
-    slug: "pixel-orchard",
-    title: "Pixel Orchard",
-    category: "Video Game",
-    year: "2024",
+    slug: "arrestocrat",
+    title: "Arrestocrat",
+    category: "LARP/Puzzle Game",
+    year: "2026",
     summary: "A cozy farming game where every tree remembers who planted it.",
+    moreInfo:
+      "Each grove keeps a short history of the hands that tended it. Seasons shift the palette more than the pace, and the work is watering, grafting, and listening to what last year’s trees still want.",
     details: [
       { label: "Role", value: "Design, Pixel Art" },
       { label: "Tools", value: "Godot, Aseprite" },
@@ -65,11 +73,13 @@ export const projects: Project[] = [
     gallery: [pixel_orchard_2.url, pixel_orchard_3.url],
   },
   {
-    slug: "signal-room",
-    title: "Signal Room",
-    category: "Installation",
-    year: "2024",
+    slug: "snow-exterminator",
+    title: "Snow Exterminator",
+    category: "Video Game",
+    year: "2026",
     summary: "A room of light columns that answer back when visitors move through them.",
+    moreInfo:
+      "Columns brighten and dim as people cross the floor, passing a signal from one to the next. The piece is less a display than a conversation: stay still and the room settles, move and it answers in light.",
     details: [
       { label: "Role", value: "Concept, Electronics" },
       { label: "Tools", value: "TouchDesigner, Arduino" },
@@ -79,11 +89,14 @@ export const projects: Project[] = [
     gallery: [signal_room_2.url, signal_room_3.url],
   },
   {
-    slug: "neon-drift",
-    title: "Neon Drift",
-    category: "Video Game",
-    year: "2023",
+    slug: "a-view-throught-the-window",
+    title: "A View Through the Window",
+    category: "Conceptualized Installation",
+    year: "2026",
     summary: "An arcade racer built around one perfect, endless drift.",
+    moreInfo:
+      "The track never straightens. Scoring comes from how cleanly the car holds a slide, and the city outside the window is there to blur. One input, one corner, held for as long as the run lasts.",
+    link: { label: "Steam", href: "https://store.steampowered.com" },
     details: [
       { label: "Role", value: "Gameplay Programming" },
       { label: "Tools", value: "Unreal Engine" },
@@ -93,11 +106,13 @@ export const projects: Project[] = [
     gallery: [neon_drift_2.url, neon_drift_3.url],
   },
   {
-    slug: "echo-garden",
-    title: "Echo Garden",
-    category: "Installation",
-    year: "2023",
+    slug: "race-golf",
+    title: "Race Golf",
+    category: "Video Game",
+    year: "2025",
     summary: "A projected garden that grows from the shadows of the people in front of it.",
+    moreInfo:
+      "Visitors cast shadows onto a wall, and plants grow along the edges of those shapes. Step aside and the garden keeps a faint trace of who was there, then slowly returns to bare ground.",
     details: [
       { label: "Role", value: "Concept, Interaction Design" },
       { label: "Tools", value: "openFrameworks, Kinect" },
@@ -107,11 +122,13 @@ export const projects: Project[] = [
     gallery: [echo_garden_2.url, echo_garden_3.url],
   },
   {
-    slug: "paper-knights",
-    title: "Paper Knights",
-    category: "Interactive Game",
-    year: "2022",
+    slug: "project-ipad-cat",
+    title: "Project iPad Cat",
+    category: "Experimental Cat Game",
+    year: "2026",
     summary: "A turn-based skirmish game cut, folded and animated from real paper.",
+    moreInfo:
+      "Units are photographed paper figures, folded so they stand and crease when they take a hit. The board is a tabletop scanned into the game, and every animation is a real fold played back frame by frame.",
     details: [
       { label: "Role", value: "Design, Art Direction" },
       { label: "Tools", value: "Unity, Paper & scissors" },
@@ -121,11 +138,13 @@ export const projects: Project[] = [
     gallery: [paper_knights_2.url, paper_knights_3.url],
   },
   {
-    slug: "deep-current",
-    title: "Deep Current",
+    slug: "convoluted-dungeon",
+    title: "Convoluted Dungeon",
     category: "Video Game",
-    year: "2022",
+    year: "2024",
     summary: "A slow dive into a low-poly ocean with no map and no hurry.",
+    moreInfo:
+      "There is no objective marker and no oxygen clock. Depth changes the colour of the water and the sounds that travel through it, and the only way forward is to keep descending until the current changes.",
     details: [
       { label: "Role", value: "Level Design, Audio" },
       { label: "Tools", value: "Unity, FMOD" },
@@ -135,11 +154,13 @@ export const projects: Project[] = [
     gallery: [deep_current_2.url, deep_current_3.url],
   },
   {
-    slug: "tilt-cabinet",
-    title: "Tilt",
-    category: "Interactive Game",
-    year: "2021",
+    slug: "breaking-banana",
+    title: "Breaking Banana",
+    category: "VideoGame",
+    year: "2025",
     summary: "A handmade arcade cabinet for a two-player game you steer by leaning.",
+    moreInfo:
+      "Two players share one cabinet and steer by shifting their weight. The plywood body tilts on a simple pivot, and the game reads that lean as the only control. Built to be played standing, shoulder to shoulder.",
     details: [
       { label: "Role", value: "Build, Game Design" },
       { label: "Tools", value: "Plywood, Raspberry Pi" },

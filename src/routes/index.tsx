@@ -32,7 +32,7 @@ function Index() {
   return (
     <main className="flex min-h-[calc(100dvh-4rem)] flex-col px-4 pb-0 md:h-[calc(100dvh-72px)] md:min-h-[640px] md:px-8">
       <div className="flex flex-col gap-4 pb-6 pt-2 md:flex-row md:items-center md:justify-between md:pb-8">
-        <h1 className="text-[22vw] font-extrabold uppercase leading-[0.85] tracking-[-0.06em] md:text-[11vw]">
+        <h1 className="text-[14vw] font-extrabold uppercase leading-[0.85] tracking-[-0.06em] md:text-[6.5vw]">
           Projects
         </h1>
         <p className="max-w-sm text-base leading-snug text-muted-foreground md:pt-6">

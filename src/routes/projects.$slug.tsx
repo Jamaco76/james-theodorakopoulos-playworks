@@ -1,6 +1,8 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { useState } from "react";
 
 import { getProject } from "@/lib/projects";
+import { cn } from "@/lib/utils";
 
 // Order in which the 16 reveal tiles fade away, in steps of 60ms.
 const TILE_ORDER = [5, 0, 9, 3, 12, 7, 1, 10, 14, 4, 8, 2, 13, 6, 11, 15];
@@ -46,13 +48,15 @@ function ProjectNotFound() {
 
 function ProjectPage() {
   const { project, next } = Route.useLoaderData();
+  const [openSlug, setOpenSlug] = useState<string | null>(null);
+  const open = openSlug === project.slug;
 
   return (
     <main
       key={project.slug}
       className="grid md:h-[calc(100dvh-72px)] md:grid-cols-2"
     >
-      <section className="relative flex min-h-[80dvh] flex-col justify-between overflow-hidden bg-panel p-4 text-panel-foreground md:min-h-0 md:p-8">
+      <section className="relative flex min-h-[80dvh] flex-col overflow-hidden bg-panel p-4 text-panel-foreground md:min-h-0 md:p-8">
         <div className="panel-wash absolute inset-0" aria-hidden="true">
           <img src={project.cover} alt="" className="h-full w-full scale-150 object-cover blur-3xl" />
           <div className="absolute inset-0 bg-panel/55" />
@@ -66,7 +70,10 @@ function ProjectPage() {
           <span className="opacity-80">{project.year}</span>
         </div>
 
-        <div className="relative">
+        <div className="relative flex min-h-0 flex-1 flex-col overflow-y-auto">
+          <div className={cn("panel-lift", open && "is-open")} />
+
+          <div>
           <h1 className="text-[15vw] font-extrabold uppercase leading-[0.9] tracking-[-0.05em] md:text-[6.5vw]">
             <span className="wipe">
               <span className="wipe-text">{project.title}</span>
@@ -85,10 +92,46 @@ function ProjectPage() {
             ))}
           </dl>
 
+          <div className={cn("more-info", open && "is-open")} aria-hidden={open ? undefined : true}>
+            <div className="more-info-inner">
+              <p
+                id="project-more-info"
+                className="more-info-copy mt-6 max-w-md rounded-2xl border border-panel-foreground/25 bg-panel/35 px-5 py-4 text-sm leading-relaxed"
+              >
+                {project.moreInfo}
+              </p>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div className="relative mt-6 flex items-center justify-between gap-4">
+          {open && project.link ? (
+            <a
+              href={project.link.href}
+              target="_blank"
+              rel="noreferrer"
+              className="info-swap inline-flex rounded-full bg-panel-foreground px-8 py-3 text-base font-semibold text-panel transition-opacity hover:opacity-80"
+            >
+              {project.link.label}
+            </a>
+          ) : !open ? (
+            <button
+              type="button"
+              aria-expanded={false}
+              aria-controls="project-more-info"
+              onClick={() => setOpenSlug(project.slug)}
+              className="inline-flex rounded-full bg-panel-foreground px-8 py-3 text-base font-semibold text-panel transition-opacity hover:opacity-80"
+            >
+              More info
+            </button>
+          ) : (
+            <span />
+          )}
           <Link
             to="/projects/$slug"
             params={{ slug: next.slug }}
-            className="mt-8 inline-flex rounded-full bg-panel-foreground px-8 py-3 text-base font-semibold text-panel transition-opacity hover:opacity-80"
+            className="inline-flex rounded-full bg-panel-foreground px-8 py-3 text-base font-semibold text-panel transition-opacity hover:opacity-80"
           >
             Next: {next.title}
           </Link>
