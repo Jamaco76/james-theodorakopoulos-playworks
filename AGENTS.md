@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio content (projects, their text and picture lists) lives in `src/lib/projects.ts`; pages read from it. Why: one place to swap placeholder projects for real ones.
+- Project pictures are Lovable asset pointers under `src/assets/projects/`, named `<slug>.jpg` (cover) and `<slug>-N.jpg` (gallery). Why: keeps media out of the repo.
+- Entry animations are plain CSS classes in `src/styles.css`; route components replay them by keying on the project slug. Why: no animation library needed.
