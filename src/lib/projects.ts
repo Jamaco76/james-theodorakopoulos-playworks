@@ -42,7 +42,7 @@ export const projects: Project[] = [
   {
     slug: "Project-Shutter-Paradox",
     title: "Project Shutter Paradox",
-    category: "Video Game",
+    category: "Video Game (WIP)",
     year: "2027",
     summary: "A quiet adventure about keeping a lighthouse lit through one long, foggy winter.",
     moreInfo:
