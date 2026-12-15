@@ -1,27 +1,7 @@
-import hollow_tide from "@/assets/projects/hollow-tide.jpg.asset.json";
-import hollow_tide_2 from "@/assets/projects/hollow-tide-2.jpg.asset.json";
-import hollow_tide_3 from "@/assets/projects/hollow-tide-3.jpg.asset.json";
-import pixel_orchard from "@/assets/projects/pixel-orchard.jpg.asset.json";
-import pixel_orchard_2 from "@/assets/projects/pixel-orchard-2.jpg.asset.json";
-import pixel_orchard_3 from "@/assets/projects/pixel-orchard-3.jpg.asset.json";
-import signal_room from "@/assets/projects/signal-room.jpg.asset.json";
-import signal_room_2 from "@/assets/projects/signal-room-2.jpg.asset.json";
-import signal_room_3 from "@/assets/projects/signal-room-3.jpg.asset.json";
-import neon_drift from "@/assets/projects/neon-drift.jpg.asset.json";
-import neon_drift_2 from "@/assets/projects/neon-drift-2.jpg.asset.json";
-import neon_drift_3 from "@/assets/projects/neon-drift-3.jpg.asset.json";
-import echo_garden from "@/assets/projects/echo-garden.jpg.asset.json";
-import echo_garden_2 from "@/assets/projects/echo-garden-2.jpg.asset.json";
-import echo_garden_3 from "@/assets/projects/echo-garden-3.jpg.asset.json";
-import paper_knights from "@/assets/projects/paper-knights.jpg.asset.json";
-import paper_knights_2 from "@/assets/projects/paper-knights-2.jpg.asset.json";
-import paper_knights_3 from "@/assets/projects/paper-knights-3.jpg.asset.json";
-import deep_current from "@/assets/projects/deep-current.jpg.asset.json";
-import deep_current_2 from "@/assets/projects/deep-current-2.jpg.asset.json";
-import deep_current_3 from "@/assets/projects/deep-current-3.jpg.asset.json";
-import tilt_cabinet from "@/assets/projects/tilt-cabinet.jpg.asset.json";
-import tilt_cabinet_2 from "@/assets/projects/tilt-cabinet-2.jpg.asset.json";
-import tilt_cabinet_3 from "@/assets/projects/tilt-cabinet-3.jpg.asset.json";
+import Conveluted_Dungeon from "@/assets/projects/Conveluted_Dungeon_img01.png";
+import Conveluted_Dungeon_1 from "@/assets/projects/Conveluted_Dungeon_img02.png";
+import Conveluted_Dungeon_2 from "@/assets/projects/Conveluted_Dungeon_img03.png";
+import Conveluted_Dungeon_3 from "@/assets/projects/Conveluted_Dungeon_img04.png";
 
 export type Project = {
   slug: string;
@@ -44,130 +24,135 @@ export const projects: Project[] = [
     title: "Project Shutter Paradox",
     category: "Video Game (WIP)",
     year: "2027",
-    summary: "A quiet adventure about keeping a lighthouse lit through one long, foggy winter.",
-    moreInfo:
-      "You tend the lamp through storms that rewrite the coastline each night. The fog hides wrecks, visitors, and a tide that remembers who left the light on. Built as a slow exploration game where the weather is the level design.",
-    link: { label: "Itch.io", href: "https://itch.io" },
+    summary: "A investigative interactive puzzle-adventure game featuring non-Euclidean environments and a custom camera controller.",
+    moreInfo: `Shutter Paradox is a first-person, 3D investigative puzzle-adventure game developed in Unreal Engine 5. The game follows a disgraced investigative journalist who, while photographing a mysterious site, is unexpectedly transported into a strange and distorted world. Stripped of his physical body and left with only his camera which has taken on strange new capabilities. You must aid the journalist in surpassing the challenges in the world laid in front of him in order to escape and return back home.
+
+The gameplay revolves around non-Euclidean environments and impossible spaces that challenge the player's understanding of the world around them. Through the use of a camera equipped with interchangeable lenses each with a unique ability, the player will solve a series of different puzzles laid out in the world around them.
+
+Shutter Paradox uses a physical camera controller for the players to interact with the virtual world. The controller allows for gyro aiming, physical lens rotation, and pressable buttons like a real camera. Combining the narrative-driven exploration, with unconventional spatial mechanics, our project aims to create an interactive experience that tests the players' problem solving skills while delivering an unique and engaging experience.`,
     details: [
-      { label: "Role", value: "Game Director, Design" },
-      { label: "Tools", value: "Unity, Blender" },
-      { label: "Platform", value: "PC, Switch" },
+      { label: "Role", value: "Team Lead, Game Design, Programming, Level/Environment Design" },
+      { label: "Tools", value: "Unreal Engine 5, Blueprint, Maya" },
+      { label: "Platform", value: "PC" },
     ],
-    cover: hollow_tide.url,
-    gallery: [hollow_tide_2.url, hollow_tide_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
     slug: "arrestocrat",
     title: "Arrestocrat",
     category: "LARP/Puzzle Game",
     year: "2026",
-    summary: "A cozy farming game where every tree remembers who planted it.",
+    summary: "Arrestocrat is a social Deduction LARP puzzle game where players must outs the guilty member of the party.",
     moreInfo:
-      "Each grove keeps a short history of the hands that tended it. Seasons shift the palette more than the pace, and the work is watering, grafting, and listening to what last year’s trees still want.",
+      "",
     details: [
-      { label: "Role", value: "Design, Pixel Art" },
-      { label: "Tools", value: "Godot, Aseprite" },
-      { label: "Platform", value: "PC, Mobile" },
+      { label: "Role", value: "Game Design, Programming" },
+      { label: "Tools", value: "Unity" },
+      { label: "Platform", value: "IRL game" },
     ],
-    cover: pixel_orchard.url,
-    gallery: [pixel_orchard_2.url, pixel_orchard_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
     slug: "snow-exterminator",
     title: "Snow Exterminator",
     category: "Video Game",
     year: "2026",
-    summary: "A room of light columns that answer back when visitors move through them.",
+    summary: "Using your dads old flamethrower Melt the snow around town freeing your neighbourhood from the snow.",
     moreInfo:
-      "Columns brighten and dim as people cross the floor, passing a signal from one to the next. The piece is less a display than a conversation: stay still and the room settles, move and it answers in light.",
-    details: [
-      { label: "Role", value: "Concept, Electronics" },
+      "",
+    link: { label: "Itch.io", href: "https://egan-li.itch.io/snow-exterminator" },
+      details: [
+      { label: "Role", value: "Game Design, Level Design, Programming" },
       { label: "Tools", value: "TouchDesigner, Arduino" },
       { label: "Platform", value: "Gallery installation" },
     ],
-    cover: signal_room.url,
-    gallery: [signal_room_2.url, signal_room_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
     slug: "a-view-throught-the-window",
     title: "A View Through the Window",
     category: "Conceptualized Installation",
     year: "2026",
-    summary: "An arcade racer built around one perfect, endless drift.",
+    summary: "",
     moreInfo:
-      "The track never straightens. Scoring comes from how cleanly the car holds a slide, and the city outside the window is there to blur. One input, one corner, held for as long as the run lasts.",
-    link: { label: "Steam", href: "https://store.steampowered.com" },
+      "",
     details: [
-      { label: "Role", value: "Gameplay Programming" },
-      { label: "Tools", value: "Unreal Engine" },
-      { label: "Platform", value: "PC, Console" },
+      { label: "Role", value: "" },
+      { label: "Tools", value: "" },
+      { label: "Platform", value: "" },
     ],
-    cover: neon_drift.url,
-    gallery: [neon_drift_2.url, neon_drift_3.url],
-  },
-  {
-    slug: "race-golf",
-    title: "Race Golf",
-    category: "Video Game",
-    year: "2025",
-    summary: "A projected garden that grows from the shadows of the people in front of it.",
-    moreInfo:
-      "Visitors cast shadows onto a wall, and plants grow along the edges of those shapes. Step aside and the garden keeps a faint trace of who was there, then slowly returns to bare ground.",
-    details: [
-      { label: "Role", value: "Concept, Interaction Design" },
-      { label: "Tools", value: "openFrameworks, Kinect" },
-      { label: "Platform", value: "Museum installation" },
-    ],
-    cover: echo_garden.url,
-    gallery: [echo_garden_2.url, echo_garden_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
     slug: "project-ipad-cat",
     title: "Project iPad Cat",
     category: "Experimental Cat Game",
     year: "2026",
-    summary: "A turn-based skirmish game cut, folded and animated from real paper.",
+    summary: "",
     moreInfo:
-      "Units are photographed paper figures, folded so they stand and crease when they take a hit. The board is a tabletop scanned into the game, and every animation is a real fold played back frame by frame.",
+      "",
     details: [
-      { label: "Role", value: "Design, Art Direction" },
-      { label: "Tools", value: "Unity, Paper & scissors" },
-      { label: "Platform", value: "PC, Tablet" },
+      { label: "Role", value: "" },
+      { label: "Tools", value: "" },
+      { label: "Platform", value: "" },
     ],
-    cover: paper_knights.url,
-    gallery: [paper_knights_2.url, paper_knights_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
-    slug: "convoluted-dungeon",
-    title: "Convoluted Dungeon",
+    slug: "race-golf",
+    title: "Race Golf",
     category: "Video Game",
-    year: "2024",
-    summary: "A slow dive into a low-poly ocean with no map and no hurry.",
+    year: "2025",
+    summary: "",
     moreInfo:
-      "There is no objective marker and no oxygen clock. Depth changes the colour of the water and the sounds that travel through it, and the only way forward is to keep descending until the current changes.",
-    details: [
-      { label: "Role", value: "Level Design, Audio" },
-      { label: "Tools", value: "Unity, FMOD" },
-      { label: "Platform", value: "PC" },
+      "",
+    link: { label: "Itch.io", href: "https://jamaco76.itch.io/racegolf" },
+      details: [
+      { label: "Role", value: "" },
+      { label: "Tools", value: "" },
+      { label: "Platform", value: "" },
     ],
-    cover: deep_current.url,
-    gallery: [deep_current_2.url, deep_current_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
   {
     slug: "breaking-banana",
     title: "Breaking Banana",
     category: "VideoGame",
     year: "2025",
-    summary: "A handmade arcade cabinet for a two-player game you steer by leaning.",
+    summary: "",
     moreInfo:
-      "Two players share one cabinet and steer by shifting their weight. The plywood body tilts on a simple pivot, and the game reads that lean as the only control. Built to be played standing, shoulder to shoulder.",
-    details: [
-      { label: "Role", value: "Build, Game Design" },
-      { label: "Tools", value: "Plywood, Raspberry Pi" },
-      { label: "Platform", value: "Arcade cabinet" },
+      "",
+    link: { label: "Itch.io", href: "https://egan-li.itch.io/breaking-banana" },
+      details: [
+      { label: "Role", value: "" },
+      { label: "Tools", value: "" },
+      { label: "Platform", value: "" },
     ],
-    cover: tilt_cabinet.url,
-    gallery: [tilt_cabinet_2.url, tilt_cabinet_3.url],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
+  },
+  {
+    slug: "convoluted-dungeon",
+    title: "Convoluted Dungeon",
+    category: "Video Game",
+    year: "2024",
+    summary: "",
+    moreInfo:
+      "",
+    link: { label: "Itch.io", href: "https://jamaco76.itch.io/ddd" },
+      details: [
+      { label: "Role", value: "" },
+      { label: "Tools", value: "" },
+      { label: "Platform", value: "" },
+    ],
+    cover: Conveluted_Dungeon,
+    gallery: [Conveluted_Dungeon_1, Conveluted_Dungeon_2, Conveluted_Dungeon_3],
   },
 ];
 

@@ -130,7 +130,7 @@ function useRefit(
   }, deps);
 }
 
-const MIN_FONT_SIZE = 8;
+const MIN_FONT_SIZE = 14;
 
 /**
  * Project summary: 75% of the panel width (full width on phones), at most 5
@@ -205,6 +205,14 @@ function FitDetails({ details }: { details: { label: string; value: string }[] }
       ))}
     </dl>
   );
+}
+
+/** Splits "more info" text at line breaks so each piece becomes its own paragraph. */
+function toParagraphs(text: string) {
+  return text
+    .split(/\r?\n/)
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 function ProjectPage() {
@@ -315,7 +323,11 @@ function ProjectPage() {
                   }}
                   className="more-info-copy more-info-scroll mt-6 shrink-0 max-h-[45dvh] w-full min-h-0 max-w-full cursor-pointer overflow-y-auto overscroll-contain rounded-2xl border border-panel-foreground/25 bg-panel/35 px-5 py-4 text-left text-sm leading-relaxed transition-colors hover:bg-panel/50 focus-visible:outline-2 focus-visible:outline-panel-foreground md:max-h-none"
                 >
-                  {project.moreInfo}
+                  {toParagraphs(project.moreInfo).map((paragraph, i) => (
+                    <p key={i} className={i > 0 ? "mt-[1em]" : undefined}>
+                      {paragraph}
+                    </p>
+                  ))}
                 </div>
               </div>
             </div>
